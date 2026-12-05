@@ -1,17 +1,25 @@
-# In class, we have made a simple turtle program that draws a square.
-# The python file (draw_square.py) for this program is included in the repository for your reference.
-# So the homework is to make a triangle in python turtle module, using the functions we learned in class.
+# In class, we went through the basic use of dictionary.
+# In this homework, you are to play the role of an RPG player, and keep track of your inventory.
+# Currently, you have 200 gold, 50 gems, 15 potions, and 90 daggers.
+inventory = {"gold": 200, "gem": 50, "potion": 15, "dagger": 90}
 
-# TODO: edit this file to make a triangle of any colour or size you like
-# Since we use a new module called turtle, regular python compiler websites (like online-python.com) will not work.
-# Please test your script in turtle supported online python environments, like
-# "https://pythonsandbox.com/turtle"
-# or "https://trinket.io/turtle"
-# or "https://stepindev.com/en/py-playground"
+# You threw 10 daggers to defeat an enemy, and you are awarded with 50 gold.
+# TODO: make these changes to the inventory
+print("After defeating an enemy with 50 daggers, your inventory is: ")
+print(inventory)
+print()
 
+# The enemy dropped 10 apples, and you picked them up.
+# TODO: add 10 apples to the inventory
+print("After picking up the enemy's apples, your inventory is: ")
+print(inventory)
+print()
 
-import turtle
-
+# You bought 10 potions with 20 gems from a merchant
+# TODO: make these changes to the inventory
+print("After buying the potions, your inventory is: ")
+print(inventory)
+print()
 
 
 
